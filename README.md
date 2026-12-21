@@ -1,4 +1,4 @@
-# Volte Gsi Guide
+# VoLTE GSI Guide
 
 VoLTE and incoming call problems on MediaTek GSI. What works, what does not.
 
@@ -19,3 +19,7 @@ On MediaTek GSI, outgoing call may work but incoming Jio call may not ring. This
 
 ## Honest truth
 Some phones never get incoming VoLTE on GSI. Stock ROM is the only full fix then. Test with DSU before permanent flash.
+
+## Download
+
+Download the zip from Releases, unzip it, then follow steps above.
